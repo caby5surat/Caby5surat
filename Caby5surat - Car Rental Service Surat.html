@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caby5surat | Reliable Car Rental Service in Surat, Gujarat</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        amber: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        },
+                        slate: {
+                            850: '#151e2e',
+                            900: '#0f172a',
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-slate-950">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo (Uses 1000003850.jpg if present in the same folder, with inline SVG fallback matching the Caby5 logo) -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <!-- Option 1: Exact uploaded logo image (keep 1000003850.jpg in the same folder when hosting) -->
+                    <div class="w-12 h-12 rounded-xl bg-white p-1 flex items-center justify-center shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+                        <img src="1000003850.jpg" alt="Caby5 Logo"
+                             class="w-full h-full object-contain"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <!-- Fallback Crisp Inline SVG matching Caby5 Logo (Black/Amber arc, yellow pin, car on curved road) -->
+                        <svg style="display:none;" viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Caby5 Brand Mark">
+                            <!-- Outer Black C-Arc -->
+                            <path d="M88 26 A42 42 0 1 0 38 92" fill="none" stroke="#0f172a" stroke-width="11" stroke-linecap="round"/>
+                            <!-- Inner Amber/Yellow Arc -->
+                            <path d="M84 32 A35 35 0 0 0 34 78" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+                            <!-- Yellow Location Pin -->
+                            <path d="M56 26 C49 26 44 31 44 38 C44 47 56 58 56 58 C56 58 68 47 68 38 C68 31 63 26 56 26 Z" fill="#f59e0b"/>
+                            <circle cx="56" cy="38" r="4.5" fill="#ffffff"/>
+                            <!-- Curved Road -->
+                            <path d="M24 92 Q50 68 96 86 L92 98 Q48 80 28 100 Z" fill="#0f172a"/>
+                            <path d="M24 92 Q48 76 80 86" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
+                            <path d="M40 88 L48 86 M58 86 L66 87 M76 89 L84 91" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+                            <!-- Sleek Car Silhouette -->
+                            <path d="M48 72 L54 61 C56 58 60 56 66 56 L82 56 C87 56 91 59 94 64 L99 66 C101 67 102 69 102 72 L102 76 C102 78 100 79 98 79 L48 79 C46 79 45 77 45 75 C45 73 46 72 48 72 Z" fill="#0f172a"/>
+                            <!-- Car Windshield -->
+                            <path d="M57 62 L65 59 L82 59 L89 64 L57 64 Z" fill="#f59e0b"/>
+                            <!-- Car Wheels -->
+                            <circle cx="60" cy="79" r="5" fill="#0f172a" stroke="#ffffff" stroke-width="2"/>
+                            <circle cx="90" cy="79" r="5" fill="#0f172a" stroke="#ffffff" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="text-2xl font-extrabold italic tracking-tight text-white">Caby<span class="text-amber-400">5</span></span>
+                        <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-amber-400 -mt-0.5">Ride • Explore • Travel</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#airport-service" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Airport Service</a>
+                    <a href="#fleet" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Our Fleet</a>
+                    <a href="#why-us" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Why Us</a>
+                    <a href="#booking" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Book a Ride</a>
+                    <a href="#contact" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#booking" class="hidden sm:inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-amber-500/20 hover:shadow-amber-400/30">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        <span>Book Now</span>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-amber-400">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-2">
+            <a href="#airport-service" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Daily Airport Service</a>
+            <a href="#fleet" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Our Fleet & Rates</a>
+            <a href="#why-us" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Why Choose Us</a>
+            <a href="#booking" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Book a Ride</a>
+            <a href="#contact" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Contact Us</a>
+            <a href="#booking" class="block text-center mt-2 bg-amber-500 text-slate-950 font-bold text-sm px-4 py-3 rounded-xl">Quick Booking Inquiry</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden pt-16 pb-20 lg:pt-24 lg:pb-28">
+        <!-- Subtle Background Glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-amber-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900 border border-slate-800 text-amber-400 text-xs font-semibold tracking-wide uppercase mb-4">
+                        <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                        Caby5 CAB • Safe Journey, Happy Memory
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight mb-6">
+                        Safe, Clean & On-Time <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500">Car Rentals</span> in Surat
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        From quick local rides and Surat Airport transfers to comfortable family outstation trips across Gujarat & Maharashtra—ride stress-free with <strong class="text-white">Caby5surat</strong>.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="tel:+919213555787" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-base px-8 py-4 rounded-xl transition-all shadow-xl shadow-amber-500/20">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919213555787?text=Hi%20Caby5surat%2C%20I%20would%20like%20to%20book%20a%20car%20rental%20from%20Udhna%20Railway%20Station%2C%20Surat." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base px-8 py-4 rounded-xl transition-all shadow-xl shadow-emerald-500/20">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>WhatsApp Booking</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="mt-10 pt-8 border-t border-slate-800/80 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl font-extrabold text-white">24/7</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Live Support</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-amber-400">100%</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Verified Drivers</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-white">0%</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Hidden Charges</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Feature Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/10 rounded-full blur-2xl"></div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Popular Routes</p>
+                                <h3 class="text-xl font-bold text-white mt-1">Surat Outstation & Local</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-slate-800 border border-slate-700 flex items-center justify-center text-amber-400">
+                                <i class="fa-solid fa-route text-xl"></i>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-950/70 border border-slate-800/80">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-plane-arrival text-amber-400"></i>
+                                    <span class="text-sm font-medium text-slate-200">Surat Airport Transfer</span>
+                                </div>
+                                <span class="text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg">From ₹499*</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-950/70 border border-slate-800/80">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-location-dot text-amber-400"></i>
+                                    <span class="text-sm font-medium text-slate-200">Surat → Ahmedabad</span>
+                                </div>
+                                <span class="text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg">₹3,500/-</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-950/70 border border-slate-800/80">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-location-dot text-amber-400"></i>
+                                    <span class="text-sm font-medium text-slate-200">Surat → Mumbai</span>
+                                </div>
+                                <span class="text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg">₹3,500/-</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-950/70 border border-slate-800/80">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-location-dot text-amber-400"></i>
+                                    <span class="text-sm font-medium text-slate-200">Surat → Vadodara</span>
+                                </div>
+                                <span class="text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg">₹2,500/-</span>
+                            </div>
+                        </div>
+
+                        <p class="text-[11px] text-slate-500 mt-4 text-center">*Fixed starting rates. Final fare depends on car type, tolls & parking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Airport Pickup & Drop Service (Flyer Showcase Section) -->
+    <section id="airport-service" class="py-20 bg-gradient-to-b from-slate-950 via-slate-900/70 to-slate-950 border-t border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                <!-- Left Column: Flyer Image Showcase Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-slate-900 border border-amber-500/40 rounded-3xl p-3 sm:p-4 shadow-2xl shadow-amber-500/10">
+                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 text-[11px] font-extrabold uppercase tracking-wider px-4 py-1 rounded-full shadow-lg whitespace-nowrap">
+                            <i class="fa-solid fa-trophy mr-1"></i> Best One-Way Service in Surat
+                        </div>
+                        <div class="overflow-hidden rounded-2xl bg-slate-950 border border-slate-800">
+                            <img src="1000003847.jpg"
+                                 alt="Caby5 CAB - Daily Airport Pickup & Drop Service Flyer: Surat to Mumbai Airport, Surat to Ahmedabad Airport"
+                                 class="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-500"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <!-- Graceful Fallback if flyer image is missing locally -->
+                            <div style="display:none;" class="flex-col items-center justify-center text-center p-10 min-h-[420px] bg-gradient-to-br from-slate-900 via-slate-950 to-amber-950/30">
+                                <div class="w-16 h-16 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
+                                    <i class="fa-solid fa-plane-departure text-3xl"></i>
+                                </div>
+                                <h3 class="text-2xl font-extrabold italic text-white">Caby<span class="text-amber-400">5</span> CAB</h3>
+                                <p class="text-xs uppercase tracking-widest text-amber-400 font-semibold mt-1">Safe Journey, Happy Memory</p>
+                                <p class="text-sm text-slate-400 mt-4 max-w-xs">Place <code class="text-amber-300 bg-slate-800 px-1.5 py-0.5 rounded">1000003847.jpg</code> in the same folder to display your official service flyer here.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Airport Service Highlights -->
+                <div class="lg:col-span-7">
+                    <div class="flex flex-wrap items-center gap-3 mb-4">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-amber-400 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-full">
+                            <i class="fa-solid fa-plane"></i> Daily Service
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-950 bg-amber-400 px-3 py-1 rounded-full">
+                            <i class="fa-solid fa-car-side"></i> All Cars Available
+                        </span>
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                        Daily Airport Pickup & Drop Service
+                    </h2>
+                    <p class="text-slate-400 mt-3 text-sm sm:text-base max-w-2xl">
+                        Punctual, comfortable, and affordable one-way & round-trip airport transfers from <strong class="text-white">Udhna Railway Station, Surat</strong>. Travel stress-free with <strong class="text-amber-400">Caby5 CAB</strong> — <em>Safe Journey, Happy Memory</em>.
+                    </p>
+
+                    <!-- 4 Airport Route Cards -->
+                    <div class="grid sm:grid-cols-2 gap-4 mt-8">
+                        <div class="bg-slate-900/90 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 transition-all">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-plane-departure text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Daily Drop</p>
+                                <h3 class="text-base font-bold text-white">Surat to Mumbai Airport</h3>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900/90 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 transition-all">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-plane-arrival text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Daily Pickup</p>
+                                <h3 class="text-base font-bold text-white">Mumbai Airport to Surat</h3>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900/90 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 transition-all">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-plane-departure text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Daily Drop</p>
+                                <h3 class="text-base font-bold text-white">Surat to Ahmedabad Airport</h3>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900/90 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 transition-all">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-plane-arrival text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Daily Pickup</p>
+                                <h3 class="text-base font-bold text-white">Ahmedabad Airport to Surat</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Highlights Row & Quick Call CTAs -->
+                    <div class="mt-8 p-5 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                        <div>
+                            <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">24/7 Direct Airport Booking</p>
+                            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-1">
+                                <a href="tel:+919213555787" class="text-lg font-extrabold text-amber-400 hover:text-amber-300 transition-colors">+91 92135 55787</a>
+                                <span class="text-slate-600 hidden sm:inline">•</span>
+                                <a href="tel:+917573909556" class="text-lg font-extrabold text-white hover:text-amber-400 transition-colors">+91 75739 09556</a>
+                            </div>
+                        </div>
+                        <a href="#booking" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm px-6 py-3 rounded-xl transition-all shadow-lg shadow-amber-500/20">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <span>Book Airport Cab</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet & Services Section -->
+    <section id="fleet" class="py-20 bg-slate-900/40 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Our Fleet & Rates</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Choose the Right Ride for Your Journey</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">Well-maintained, sanitized, and air-conditioned cars available from Udhna Railway Station, Surat for local & outstation travel.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Sedan Card -->
+                <div class="bg-slate-900 border border-slate-800 hover:border-amber-500/50 rounded-3xl p-6 flex flex-col justify-between transition-all hover:-translate-y-1 shadow-xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-5">
+                            <i class="fa-solid fa-car text-2xl"></i>
+                        </div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold text-white">Sedan</h3>
+                            <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">4 Seater</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-4">Dzire / Etios • AC, Comfortable for city & outstation.</p>
+                        <ul class="space-y-2 text-sm text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Full AC & Clean Cabin</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Comfortable for 4 Passengers</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> City & Outstation Rides</li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800">
+                        <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Per KM Rate</p>
+                        <div class="flex items-baseline gap-1 mt-1 mb-4">
+                            <span class="text-3xl font-extrabold text-amber-400">₹12</span>
+                            <span class="text-sm text-slate-400">/ km</span>
+                        </div>
+                        <button onclick="selectCarType('Sedan - ₹12/km')" class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-white font-semibold text-sm transition-colors">
+                            Book Sedan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ertiga Card -->
+                <div class="bg-slate-900 border border-amber-500/40 rounded-3xl p-6 flex flex-col justify-between transition-all hover:-translate-y-1 shadow-xl relative">
+                    <span class="absolute -top-3 right-6 bg-amber-500 text-slate-950 text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full">Most Popular</span>
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-5">
+                            <i class="fa-solid fa-van-shuttle text-2xl"></i>
+                        </div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold text-white">Ertiga</h3>
+                            <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">6–7 Seater</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-4">6–7 Seater SUV • AC, Ideal for family trips.</p>
+                        <ul class="space-y-2 text-sm text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Rear AC Vents</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Spacious Luggage Room</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Ideal for Family Outstation</li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800">
+                        <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Per KM Rate</p>
+                        <div class="flex items-baseline gap-1 mt-1 mb-4">
+                            <span class="text-3xl font-extrabold text-amber-400">₹15</span>
+                            <span class="text-sm text-slate-400">/ km</span>
+                        </div>
+                        <button onclick="selectCarType('Ertiga - ₹15/km')" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition-colors">
+                            Book Ertiga
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Innova Crysta Card -->
+                <div class="bg-slate-900 border border-slate-800 hover:border-amber-500/50 rounded-3xl p-6 flex flex-col justify-between transition-all hover:-translate-y-1 shadow-xl">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-5">
+                            <i class="fa-solid fa-crown text-2xl"></i>
+                        </div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold text-white">Innova Crysta</h3>
+                            <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">7 Seater</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-4">7 Seater Premium SUV • AC, Luxury & long distance comfort.</p>
+                        <ul class="space-y-2 text-sm text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Premium Captain/Bench Comfort</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Powerful Dual AC</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Best for Corporate & Long Trips</li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800">
+                        <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Per KM Rate</p>
+                        <div class="flex items-baseline gap-1 mt-1 mb-4">
+                            <span class="text-3xl font-extrabold text-amber-400">₹19</span>
+                            <span class="text-sm text-slate-400">/ km</span>
+                        </div>
+                        <button onclick="selectCarType('Innova Crysta - ₹19/km')" class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-white font-semibold text-sm transition-colors">
+                            Book Innova Crysta
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="why-us" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Our Services</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Complete Car Rental Solutions in Surat</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">Reliable, punctual, and comfortable rides tailored for every travel need.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-900/70 border border-slate-800 rounded-3xl p-6">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-city text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Local Surat City Rides</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Hourly and point-to-point cabs across Udhna, Vesu, Adajan, Varachha, and all Surat areas.</p>
+                </div>
+
+                <div class="bg-slate-900/70 border border-slate-800 rounded-3xl p-6">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-road text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Outstation Cabs</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">One-way & round-trip taxis from Surat to Ahmedabad, Mumbai, Vadodara, Nashik, Shirdi & more.</p>
+                </div>
+
+                <div class="bg-slate-900/70 border border-slate-800 rounded-3xl p-6">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-train-subway text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Airport / Railway Pickup & Drop</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">On-time pickups and drops at Udhna Railway Station, Surat Railway Station & Surat Airport.</p>
+                </div>
+
+                <div class="bg-slate-900/70 border border-slate-800 rounded-3xl p-6">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-briefcase text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Corporate & Wedding Rentals</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Premium fleet packages with Innova Crysta & Ertiga for business travel, events, and weddings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking / Inquiry Form Section -->
+    <section id="booking" class="py-20 bg-slate-900/50 border-t border-slate-800/80">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div class="text-center mb-8">
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Instant Inquiry</span>
+                    <h2 class="text-3xl font-extrabold text-white mt-2">Book Your Ride with Caby5surat</h2>
+                    <p class="text-slate-400 mt-2 text-sm">Fill in your trip details below to send a pre-filled booking message directly on WhatsApp.</p>
+                </div>
+
+                <form id="booking-form" class="space-y-5">
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="customerName" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Your Name</label>
+                            <div class="relative">
+                                <i class="fa-solid fa-user absolute left-4 top-1/2 -translate-y-1/2 text-amber-400"></i>
+                                <input type="text" id="customerName" name="customerName" required placeholder="Enter your full name"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Phone Number</label>
+                            <div class="relative">
+                                <i class="fa-solid fa-phone absolute left-4 top-1/2 -translate-y-1/2 text-amber-400"></i>
+                                <input type="tel" id="phone" name="phone" required pattern="[0-9+\s-]{10,15}" placeholder="+91 92135 55787"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="pickup" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Pickup Location</label>
+                            <div class="relative">
+                                <i class="fa-solid fa-location-dot absolute left-4 top-1/2 -translate-y-1/2 text-amber-400"></i>
+                                <input type="text" id="pickup" name="pickup" required placeholder="e.g., Udhna Railway Station, Surat"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="drop" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Drop Location</label>
+                            <div class="relative">
+                                <i class="fa-solid fa-flag-checkered absolute left-4 top-1/2 -translate-y-1/2 text-amber-400"></i>
+                                <input type="text" id="drop" name="drop" required placeholder="e.g., Surat Airport / Ahmedabad"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="carType" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Car Type</label>
+                            <select id="carType" name="carType" required
+                                class="w-full px-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all">
+                                <option value="Sedan - ₹12/km" selected>Sedan (₹12 / km)</option>
+                                <option value="Ertiga - ₹15/km">Ertiga (₹15 / km)</option>
+                                <option value="Innova Crysta - ₹19/km">Innova Crysta (₹19 / km)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="date" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Pickup Date & Time</label>
+                            <input type="datetime-local" id="date" name="date" required
+                                class="w-full px-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-base py-4 rounded-xl transition-all shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Book on WhatsApp</span>
+                    </button>
+                </form>
+
+                <!-- Interactive Confirmation Message Box (Hidden by default) -->
+                <div id="confirmation-box" class="hidden mt-6 p-5 rounded-2xl bg-emerald-500/10 border border-emerald-500/40 text-emerald-300">
+                    <div class="flex items-start gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0">
+                            <i class="fa-solid fa-circle-check text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white text-base">Inquiry Received! Thank you for choosing Caby5surat.</h4>
+                            <p id="confirmation-details" class="text-sm text-emerald-200/90 mt-1 leading-relaxed"></p>
+                            <div class="mt-3 flex flex-wrap gap-3">
+                                <a id="whatsapp-confirm-link" href="#" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs px-4 py-2 rounded-lg transition-colors">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                    <span>Send on WhatsApp Now</span>
+                                </a>
+                                <button type="button" onclick="resetBookingForm()" class="text-xs font-semibold text-slate-300 hover:text-white underline px-2 py-2">
+                                    Book Another Ride
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer Section -->
+    <footer id="contact" class="bg-slate-950 border-t border-slate-800 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-12 border-b border-slate-800/80">
+                <!-- Brand Info -->
+                <div>
+                    <a href="#home" class="flex items-center gap-3 mb-4 group">
+                        <div class="w-12 h-12 rounded-xl bg-white p-1 flex items-center justify-center shadow-lg shadow-amber-500/20 overflow-hidden shrink-0">
+                            <img src="1000003850.jpg" alt="Caby5 Logo"
+                                 class="w-full h-full object-contain"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                            <svg style="display:none;" viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Caby5 Brand Mark">
+                                <path d="M88 26 A42 42 0 1 0 38 92" fill="none" stroke="#0f172a" stroke-width="11" stroke-linecap="round"/>
+                                <path d="M84 32 A35 35 0 0 0 34 78" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M56 26 C49 26 44 31 44 38 C44 47 56 58 56 58 C56 58 68 47 68 38 C68 31 63 26 56 26 Z" fill="#f59e0b"/>
+                                <circle cx="56" cy="38" r="4.5" fill="#ffffff"/>
+                                <path d="M24 92 Q50 68 96 86 L92 98 Q48 80 28 100 Z" fill="#0f172a"/>
+                                <path d="M24 92 Q48 76 80 86" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
+                                <path d="M40 88 L48 86 M58 86 L66 87 M76 89 L84 91" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M48 72 L54 61 C56 58 60 56 66 56 L82 56 C87 56 91 59 94 64 L99 66 C101 67 102 69 102 72 L102 76 C102 78 100 79 98 79 L48 79 C46 79 45 77 45 75 C45 73 46 72 48 72 Z" fill="#0f172a"/>
+                                <path d="M57 62 L65 59 L82 59 L89 64 L57 64 Z" fill="#f59e0b"/>
+                                <circle cx="60" cy="79" r="5" fill="#0f172a" stroke="#ffffff" stroke-width="2"/>
+                                <circle cx="90" cy="79" r="5" fill="#0f172a" stroke="#ffffff" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="leading-tight">
+                            <span class="text-2xl font-extrabold italic tracking-tight text-white">Caby<span class="text-amber-400">5</span></span>
+                            <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-amber-400 -mt-0.5">Ride • Explore • Travel</span>
+                        </div>
+                    </a>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Your trusted car rental partner in Surat, Gujarat. Safe, affordable, and reliable local, airport, and outstation cab services 24/7.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#home" class="hover:text-amber-400 transition-colors">Home</a></li>
+                        <li><a href="#airport-service" class="hover:text-amber-400 transition-colors">Daily Airport Service</a></li>
+                        <li><a href="#fleet" class="hover:text-amber-400 transition-colors">Fleet & Starting Rates</a></li>
+                        <li><a href="#why-us" class="hover:text-amber-400 transition-colors">Why Choose Us</a></li>
+                        <li><a href="#booking" class="hover:text-amber-400 transition-colors">Quick Booking Form</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Contact & Location</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+                            <span>Udhna Railway Station, Surat, Gujarat</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <a href="tel:+919213555787" class="hover:text-amber-400 transition-colors">+91 92135 55787</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <a href="tel:+917573909556" class="hover:text-amber-400 transition-colors">+91 75739 09556</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="year"></span> Caby5surat / Caby5 CAB. All rights reserved.</p>
+                <p>Safe Journey, Happy Memory • Udhna Railway Station, Surat</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Booking Button -->
+    <a href="https://wa.me/919213555787?text=Hi%20Caby5surat%2C%20I%20would%20like%20to%20book%20a%20car%20rental%20in%20Surat."
+       target="_blank" rel="noopener noreferrer" aria-label="Book on WhatsApp"
+       class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-5 py-3.5 rounded-full shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="hidden sm:inline">WhatsApp Booking</span>
+    </a>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Set default pickup date & time
+        const dateInput = document.getElementById('date');
+        if (dateInput) {
+            const now = new Date();
+            now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+            dateInput.value = now.toISOString().slice(0, 16);
+        }
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Quick select car type from fleet cards
+        function selectCarType(carType) {
+            const select = document.getElementById('carType');
+            if (select) {
+                select.value = carType;
+            }
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Booking form submission handler
+        const bookingForm = document.getElementById('booking-form');
+        const confirmationBox = document.getElementById('confirmation-box');
+        const confirmationDetails = document.getElementById('confirmation-details');
+        const whatsappConfirmLink = document.getElementById('whatsapp-confirm-link');
+
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const customerName = document.getElementById('customerName').value.trim();
+            const pickup = document.getElementById('pickup').value.trim();
+            const drop = document.getElementById('drop').value.trim();
+            const date = document.getElementById('date').value;
+            const carType = document.getElementById('carType').value;
+            const phone = document.getElementById('phone').value.trim();
+
+            confirmationDetails.textContent =
+                `Thank you ${customerName}! Your request for ${carType} from "${pickup}" to "${drop}" on ${date.replace('T', ' ')} is ready. Click below if WhatsApp didn't open automatically.`;
+
+            const waMessage = encodeURIComponent(
+                `Hi Caby5surat, I want to book a car:\n• Name: ${customerName}\n• Phone: ${phone}\n• Car Type: ${carType}\n• Pickup: ${pickup}\n• Drop: ${drop}\n• Date & Time: ${date.replace('T', ' ')}`
+            );
+            const waUrl = `https://wa.me/919213555787?text=${waMessage}`;
+            whatsappConfirmLink.href = waUrl;
+
+            confirmationBox.classList.remove('hidden');
+            confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            window.open(waUrl, '_blank');
+        });
+
+        function resetBookingForm() {
+            bookingForm.reset();
+            const now = new Date();
+            now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+            dateInput.value = now.toISOString().slice(0, 16);
+            confirmationBox.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
